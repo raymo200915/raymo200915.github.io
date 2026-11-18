@@ -15,6 +15,6 @@ header_pages:
   - about.md
   - subscribe.html
   - contact.html
-reader_app_url: ""
+reader_app_url: "https://script.google.com/macros/s/AKfycbwuSPrGU7GcsrfGp5VTKN13iMgycdDv3qJEs4o4Qr56paBO8Eo0YuiP-1YBdJlA1l-J/exec"
 plugins:
   - jekyll-sitemap
